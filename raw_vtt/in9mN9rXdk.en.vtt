@@ -1,0 +1,1533 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.079 --> 00:00:04.480
+If there's one thing I'm good at after
+
+00:00:01.799 --> 00:00:06.519
+testing over 400 trading algos, it's
+
+00:00:04.480 --> 00:00:08.159
+knowing which ones actually make money
+
+00:00:06.519 --> 00:00:10.600
+and which ones are lying to you. One
+
+00:00:08.159 --> 00:00:12.760
+client sent me a back test making $1.6
+
+00:00:10.600 --> 00:00:14.239
+million a year with a max drawdown of
+
+00:00:12.760 --> 00:00:15.920
+just $650.
+
+00:00:14.239 --> 00:00:18.120
+Another client though was only winning
+
+00:00:15.920 --> 00:00:19.520
+about 55% of his trades, and if you're
+
+00:00:18.120 --> 00:00:21.200
+being honest, you probably would have
+
+00:00:19.520 --> 00:00:23.239
+picked the first one. But here's the
+
+00:00:21.200 --> 00:00:25.799
+strangest part. The second one is the
+
+00:00:23.239 --> 00:00:27.239
+one who did 100% a year after that. Now,
+
+00:00:25.799 --> 00:00:29.200
+I've worked with hedge funds, family
+
+00:00:27.239 --> 00:00:31.120
+funds, and some really big independent
+
+00:00:29.200 --> 00:00:33.279
+traders have all paid me to build and
+
+00:00:31.120 --> 00:00:35.319
+test their ideas. And after eight years
+
+00:00:33.279 --> 00:00:36.840
+of trading as well, and now running more
+
+00:00:35.319 --> 00:00:39.000
+than half a million dollars of my own
+
+00:00:36.840 --> 00:00:40.919
+money with algorithms, I found out what
+
+00:00:39.000 --> 00:00:42.580
+the winners know that most traders never
+
+00:00:40.919 --> 00:00:44.779
+figure out. It comes down to seven
+
+00:00:42.580 --> 00:00:46.860
+things, and number one is the opposite
+
+00:00:44.779 --> 00:00:48.500
+of what people kept asking me for. So
+
+00:00:46.860 --> 00:00:50.299
+let's get straight into this. Someone
+
+00:00:48.500 --> 00:00:52.060
+came to me with a strategy that had 10
+
+00:00:50.299 --> 00:00:53.740
+filters on it. That's 10 different
+
+00:00:52.060 --> 00:00:55.459
+things that all had to line up before it
+
+00:00:53.740 --> 00:00:57.020
+was allowed to take a single trade. And
+
+00:00:55.459 --> 00:00:58.950
+then they told me that four of them
+
+00:00:57.020 --> 00:01:00.020
+really only actually mattered. The other
+
+00:00:58.950 --> 00:01:02.459
+[gasps] six were there because they
+
+00:01:00.020 --> 00:01:04.099
+figured more had to be better. And I get
+
+00:01:02.459 --> 00:01:05.900
+it, because that's what most people kept
+
+00:01:04.099 --> 00:01:07.180
+asking me for as well. I actually went
+
+00:01:05.900 --> 00:01:08.940
+back through my old emails for this
+
+00:01:07.180 --> 00:01:10.699
+particular video, and 50 people had
+
+00:01:08.940 --> 00:01:12.660
+asked me to add something special to
+
+00:01:10.699 --> 00:01:14.059
+their own strategy or something new.
+
+00:01:12.660 --> 00:01:16.220
+Sometimes that was a new feature,
+
+00:01:14.059 --> 00:01:18.019
+sometimes it was even more filters. And
+
+00:01:16.220 --> 00:01:19.540
+here's why that's a huge problem. Let's
+
+00:01:18.019 --> 00:01:22.980
+say you've got 10 filters and you can
+
+00:01:19.540 --> 00:01:24.720
+turn each one on or off. That's 1,024
+
+00:01:22.980 --> 00:01:27.040
+different versions of the same strategy.
+
+00:01:24.720 --> 00:01:28.480
+And now your AI like ChatGPT or Claude
+
+00:01:27.040 --> 00:01:30.760
+will happily test every single one of
+
+00:01:28.480 --> 00:01:32.959
+them for you. But let's say I know for
+
+00:01:30.760 --> 00:01:34.199
+certain that none of them actually work,
+
+00:01:32.959 --> 00:01:36.080
+but you're the one testing them and
+
+00:01:34.199 --> 00:01:37.680
+you've got no idea. Every version is
+
+00:01:36.080 --> 00:01:40.239
+simply just a coin flip and you give
+
+00:01:37.680 --> 00:01:42.239
+each one 10 trades. About 56 of them are
+
+00:01:40.239 --> 00:01:44.120
+still going to show you an 80% win rate
+
+00:01:42.239 --> 00:01:45.760
+or better, and that's completely down to
+
+00:01:44.120 --> 00:01:47.199
+luck. So which one do you think you're
+
+00:01:45.760 --> 00:01:48.440
+actually going to end up trading? You're
+
+00:01:47.199 --> 00:01:49.639
+probably going to pick the best ones
+
+00:01:48.440 --> 00:01:52.120
+that you've just tested out of that
+
+00:01:49.639 --> 00:01:54.040
+1,024 variations because that's the
+
+00:01:52.120 --> 00:01:56.040
+obvious thing to do. And hey, look, I
+
+00:01:54.040 --> 00:01:58.040
+would as well. And if you go up to 20
+
+00:01:56.040 --> 00:01:59.919
+filters, you're now at over a million
+
+00:01:58.040 --> 00:02:01.292
+versions. In my experience, the more
+
+00:01:59.919 --> 00:02:02.972
+complicated made the strategy in
+
+00:02:01.292 --> 00:02:04.612
+general, the worse the live results
+
+00:02:02.972 --> 00:02:06.692
+tended to be. So, that's the first thing
+
+00:02:04.612 --> 00:02:08.292
+the winners actually did. They kept it
+
+00:02:06.692 --> 00:02:10.172
+simple. And if you don't believe some
+
+00:02:08.292 --> 00:02:11.652
+guy on YouTube like myself, look at the
+
+00:02:10.172 --> 00:02:13.492
+well-known quants who have worked at all
+
+00:02:11.652 --> 00:02:15.012
+the big funds. They pretty much all
+
+00:02:13.492 --> 00:02:17.052
+agree on this one thing. The only
+
+00:02:15.012 --> 00:02:18.372
+exception is sometimes complicated can
+
+00:02:17.052 --> 00:02:19.972
+sometimes work for them because they've
+
+00:02:18.372 --> 00:02:20.972
+got the infrastructure to pull it off,
+
+00:02:19.972 --> 00:02:22.412
+especially if you're doing really
+
+00:02:20.972 --> 00:02:24.252
+complex things like market making.
+
+00:02:22.412 --> 00:02:25.532
+Complexity sometimes can add quite a lot
+
+00:02:24.252 --> 00:02:27.212
+of value, but normally all that
+
+00:02:25.532 --> 00:02:28.852
+complexity does route back actually to a
+
+00:02:27.212 --> 00:02:30.452
+simple idea. And look, you can check
+
+00:02:28.852 --> 00:02:32.332
+this on your own strategies tonight.
+
+00:02:30.452 --> 00:02:34.212
+Take one filter out and run it again and
+
+00:02:32.332 --> 00:02:35.652
+see what changes. If nothing really
+
+00:02:34.212 --> 00:02:37.652
+changes, I would often just leave it
+
+00:02:35.652 --> 00:02:39.452
+out. And if your performance drops a
+
+00:02:37.652 --> 00:02:41.292
+ton, then you realize that actually that
+
+00:02:39.452 --> 00:02:42.292
+one filter was making the most impact
+
+00:02:41.292 --> 00:02:44.332
+and the rest are probably not that
+
+00:02:42.292 --> 00:02:45.972
+important. But simple on its own isn't
+
+00:02:44.332 --> 00:02:47.992
+enough because a simple rule could still
+
+00:02:45.972 --> 00:02:49.872
+be lucky. So, how do you know yours
+
+00:02:47.992 --> 00:02:51.992
+isn't? Well, that's what the client who
+
+00:02:49.872 --> 00:02:53.752
+did 100% a year actually knew. His name
+
+00:02:51.992 --> 00:02:55.552
+was Jason, and when he first came to me,
+
+00:02:53.752 --> 00:02:57.312
+he had just had a losing year. He was
+
+00:02:55.552 --> 00:02:58.912
+still winning though about 45% of his
+
+00:02:57.312 --> 00:03:00.152
+trades, and he was really struggling
+
+00:02:58.912 --> 00:03:02.352
+with where to put his stops and his
+
+00:03:00.152 --> 00:03:04.312
+targets. But he was really good at one
+
+00:03:02.352 --> 00:03:06.352
+thing. He could tell you exactly why the
+
+00:03:04.312 --> 00:03:08.152
+money was there in the first place. And
+
+00:03:06.352 --> 00:03:09.872
+primarily, he traded small companies
+
+00:03:08.152 --> 00:03:11.472
+under a billion dollar market cap. Let's
+
+00:03:09.872 --> 00:03:13.472
+say one of those small cap companies
+
+00:03:11.472 --> 00:03:15.232
+files paperwork or an SEC filing that
+
+00:03:13.472 --> 00:03:17.152
+lets it sell new shares. It hasn't
+
+00:03:15.232 --> 00:03:19.232
+actually sold any yet, but it is nearly
+
+00:03:17.152 --> 00:03:21.352
+out of cash. So, you can have a pretty
+
+00:03:19.232 --> 00:03:23.312
+good guess at what the next bit of news
+
+00:03:21.352 --> 00:03:24.872
+is going to be. Most people find out
+
+00:03:23.312 --> 00:03:26.032
+when the actual headline comes out, but
+
+00:03:24.872 --> 00:03:27.452
+he was able to do really good
+
+00:03:26.032 --> 00:03:29.012
+predictions beforehand. And that's
+
+00:03:27.452 --> 00:03:30.452
+because if you had read the filing, you
+
+00:03:29.012 --> 00:03:32.012
+would have been expecting it. He already
+
+00:03:30.452 --> 00:03:33.612
+had the reason. What he was missing
+
+00:03:32.012 --> 00:03:35.372
+though was the actual numbers. So, we
+
+00:03:33.612 --> 00:03:36.812
+took his strategies and ran them on real
+
+00:03:35.372 --> 00:03:38.532
+data with enough trades that it could
+
+00:03:36.812 --> 00:03:40.652
+actually be trusted statistically. He
+
+00:03:38.532 --> 00:03:42.692
+went from winning 45% of his trades to
+
+00:03:40.652 --> 00:03:44.252
+55%. Now, I know that doesn't sound like
+
+00:03:42.692 --> 00:03:45.692
+much, so let's actually look at his
+
+00:03:44.252 --> 00:03:47.452
+chart. For months, it was going
+
+00:03:45.692 --> 00:03:48.932
+absolutely nowhere, and then this arrow
+
+00:03:47.452 --> 00:03:50.492
+is when he started working with me, and
+
+00:03:48.932 --> 00:03:52.532
+this is what happened afterwards. And
+
+00:03:50.492 --> 00:03:54.132
+shortly after that, he did 100% a year,
+
+00:03:52.532 --> 00:03:55.372
+which really isn't normal by the way, so
+
+00:03:54.132 --> 00:03:57.612
+please don't expect that from your own
+
+00:03:55.372 --> 00:03:59.292
+results. But the edge was always his,
+
+00:03:57.612 --> 00:04:00.652
+and he was able to exploit something
+
+00:03:59.292 --> 00:04:02.092
+that he actually understood why it would
+
+00:04:00.652 --> 00:04:04.014
+make money. We simply just put the
+
+00:04:02.092 --> 00:04:05.494
+numbers on it so we could optimize it,
+
+00:04:04.014 --> 00:04:08.174
+so we had a lot more conviction around
+
+00:04:05.494 --> 00:04:09.854
+it. So, that's number two. They knew why
+
+00:04:08.174 --> 00:04:11.294
+it made money before they tested it. And
+
+00:04:09.854 --> 00:04:13.094
+you can try this right now with whatever
+
+00:04:11.294 --> 00:04:14.614
+you're trading. Say in one sentence,
+
+00:04:13.094 --> 00:04:16.694
+who's paying you and why they're going
+
+00:04:14.614 --> 00:04:18.334
+to keep doing it? If all you've got is,
+
+00:04:16.694 --> 00:04:19.694
+well, the back test went up, then you
+
+00:04:18.334 --> 00:04:21.653
+don't actually really have a reason. But
+
+00:04:19.694 --> 00:04:23.374
+if you can say it out loud, then so can
+
+00:04:21.653 --> 00:04:24.494
+everybody else. So, once people know
+
+00:04:23.374 --> 00:04:26.494
+about it, shouldn't it just stop
+
+00:04:24.494 --> 00:04:28.254
+working? Well, back in May, I gave a
+
+00:04:26.494 --> 00:04:30.054
+strategy away for everyone on X, or
+
+00:04:28.254 --> 00:04:31.654
+known as Twitter, completely for free,
+
+00:04:30.054 --> 00:04:33.054
+which tells you how worried I was about
+
+00:04:31.654 --> 00:04:34.854
+someone actually stealing it. It was
+
+00:04:33.054 --> 00:04:36.614
+simply just one rule. If Bitcoin is
+
+00:04:34.854 --> 00:04:38.414
+above its average price from the last 50
+
+00:04:36.614 --> 00:04:39.974
+days, you own it or you buy it. And if
+
+00:04:38.414 --> 00:04:42.334
+it drops below, you sell it and sit in
+
+00:04:39.974 --> 00:04:46.134
+cash. And in the back test, $10,000 in
+
+00:04:42.334 --> 00:04:47.794
+2017 turned into about $672,000
+
+00:04:46.134 --> 00:04:49.434
+by the time I posted it. If you had just
+
+00:04:47.794 --> 00:04:51.874
+bought Bitcoin though and held it, you
+
+00:04:49.434 --> 00:04:53.314
+would have about $174,000.
+
+00:04:51.874 --> 00:04:54.594
+And keep in mind, that's just one coin
+
+00:04:53.314 --> 00:04:55.914
+and it had gone up a lot over that
+
+00:04:54.594 --> 00:04:57.754
+period of time. Now, here's actually
+
+00:04:55.914 --> 00:04:59.154
+what I hear all the time. If people know
+
+00:04:57.754 --> 00:05:00.554
+about it, the edge is gone, you can't
+
+00:04:59.154 --> 00:05:01.994
+trade it anymore. And personally, you
+
+00:05:00.554 --> 00:05:03.794
+don't get more public than, you know, a
+
+00:05:01.994 --> 00:05:05.434
+moving average strategy that anyone can
+
+00:05:03.794 --> 00:05:07.634
+code and anyone can look up and back
+
+00:05:05.434 --> 00:05:09.354
+test. So, why would it still work?
+
+00:05:07.634 --> 00:05:10.914
+Well, because of how people behave.
+
+00:05:09.354 --> 00:05:12.114
+Sometimes things go up and everyone
+
+00:05:10.914 --> 00:05:13.914
+starts talking about it and they all
+
+00:05:12.114 --> 00:05:15.154
+pile in late. And the move keeps on
+
+00:05:13.914 --> 00:05:16.474
+going for a lot longer than you'd
+
+00:05:15.154 --> 00:05:18.114
+actually think it would. And that's
+
+00:05:16.474 --> 00:05:20.274
+primarily what you call trend following,
+
+00:05:18.114 --> 00:05:21.714
+and it's not a new concept at all. AQR,
+
+00:05:20.274 --> 00:05:23.714
+actually one of the biggest quant hedge
+
+00:05:21.714 --> 00:05:25.754
+funds in the world, tested it all the
+
+00:05:23.714 --> 00:05:27.234
+way back in 1880 and found it was
+
+00:05:25.754 --> 00:05:29.554
+consistently profitable over the next
+
+00:05:27.234 --> 00:05:30.794
+110 years. And in that same back test,
+
+00:05:29.554 --> 00:05:33.434
+it still more than doubled since the
+
+00:05:30.794 --> 00:05:35.474
+start of 2022. So, if everybody can see
+
+00:05:33.434 --> 00:05:37.594
+it, why doesn't everybody just do it?
+
+00:05:35.474 --> 00:05:39.114
+Because it comes with a price. At one
+
+00:05:37.594 --> 00:05:41.954
+point in that back test, the strategy
+
+00:05:39.114 --> 00:05:44.114
+was down 64%. If you started at the
+
+00:05:41.954 --> 00:05:46.994
+worst time, your $10,000 is now only
+
+00:05:44.114 --> 00:05:48.554
+worth about 3,600. And only about one in
+
+00:05:46.994 --> 00:05:50.474
+four of those trades actually made any
+
+00:05:48.554 --> 00:05:52.074
+money. So, you're wrong, you're wrong,
+
+00:05:50.474 --> 00:05:53.354
+and you're wrong again. And then you got
+
+00:05:52.074 --> 00:05:55.114
+one big winner that pays for most of
+
+00:05:53.354 --> 00:05:56.714
+them. Most people just simply can't see
+
+00:05:55.114 --> 00:05:58.914
+through that, and that's exactly why it
+
+00:05:56.714 --> 00:06:00.154
+pays you. It's called a risk premium.
+
+00:05:58.914 --> 00:06:01.834
+What this just means is you're getting
+
+00:06:00.154 --> 00:06:03.674
+paid to take a risk that other people do
+
+00:06:01.834 --> 00:06:05.695
+not want to take. So, why can this one
+
+00:06:03.674 --> 00:06:06.975
+be public when other edges can't they
+
+00:06:05.695 --> 00:06:08.735
+actually do disappear when people know
+
+00:06:06.975 --> 00:06:10.495
+about them? Well, some edges are like
+
+00:06:08.735 --> 00:06:12.335
+money sitting on the street. The first
+
+00:06:10.495 --> 00:06:13.815
+person to walk past it picks it up and
+
+00:06:12.335 --> 00:06:15.455
+then it's gone. That's called an
+
+00:06:13.815 --> 00:06:17.295
+inefficiency and we'll get to one of
+
+00:06:15.455 --> 00:06:18.815
+those later in the video. But a Vist
+
+00:06:17.295 --> 00:06:20.175
+premium is simply money sitting in the
+
+00:06:18.815 --> 00:06:22.575
+middle of a freeway, for example, or a
+
+00:06:20.175 --> 00:06:24.295
+highway. Everybody can see it. You've
+
+00:06:22.575 --> 00:06:26.215
+just got to be willing to go out there
+
+00:06:24.295 --> 00:06:28.135
+and get it. Jim Simons actually ran one
+
+00:06:26.215 --> 00:06:30.215
+of the best hedge funds of all time and
+
+00:06:28.135 --> 00:06:32.175
+put it like this. Everything is to some
+
+00:06:30.215 --> 00:06:34.455
+extent a compromise. Not everything can
+
+00:06:32.175 --> 00:06:36.215
+be perfect. So there's always a pro and
+
+00:06:34.455 --> 00:06:38.135
+there's always a con. And that's number
+
+00:06:36.215 --> 00:06:39.935
+three. But the winners didn't care that
+
+00:06:38.135 --> 00:06:41.775
+it was public because they knew what it
+
+00:06:39.935 --> 00:06:44.055
+was going to cost them. So for your own
+
+00:06:41.775 --> 00:06:45.575
+strategy, try and name that price. Now,
+
+00:06:44.055 --> 00:06:47.255
+one client actually had millions in this
+
+00:06:45.575 --> 00:06:49.375
+kind of strategy already, and what he
+
+00:06:47.255 --> 00:06:50.975
+asked me instead for is number seven on
+
+00:06:49.375 --> 00:06:52.055
+this list. But first, let's say you've
+
+00:06:50.975 --> 00:06:53.895
+got all of that.
+
+00:06:52.055 --> 00:06:55.415
+How do you know if it actually works?
+
+00:06:53.895 --> 00:06:57.175
+Well, this is where people tell me, I've
+
+00:06:55.415 --> 00:06:59.655
+already back tested it. One client had
+
+00:06:57.175 --> 00:07:01.295
+been testing a walk forward for months.
+
+00:06:59.655 --> 00:07:02.775
+So watching it day by day and writing
+
+00:07:01.295 --> 00:07:05.015
+down what it did. And it was winning
+
+00:07:02.775 --> 00:07:06.975
+about 60% of the time and with winners
+
+00:07:05.015 --> 00:07:08.215
+about three times the size of losers. If
+
+00:07:06.975 --> 00:07:10.295
+that's real, that's an incredible
+
+00:07:08.215 --> 00:07:12.135
+strategy. And hey, I might invest with
+
+00:07:10.295 --> 00:07:13.455
+him as well. So we took the rules
+
+00:07:12.135 --> 00:07:15.215
+exactly how they were written down and
+
+00:07:13.455 --> 00:07:18.135
+then coded them. The win rate though
+
+00:07:15.215 --> 00:07:20.415
+came back at 22%. So how do you go from
+
+00:07:18.135 --> 00:07:22.655
+60% to 22? Well, if we [gasps] have a
+
+00:07:20.415 --> 00:07:24.055
+look at the number of trades, he was
+
+00:07:22.655 --> 00:07:26.095
+thinking there was about seven trades a
+
+00:07:24.055 --> 00:07:28.015
+month. So you would expect about 14
+
+00:07:26.095 --> 00:07:29.495
+trades in two months. Well, the code
+
+00:07:28.015 --> 00:07:30.935
+actually showed there were 100 trades
+
+00:07:29.495 --> 00:07:32.655
+happening over those two months. The
+
+00:07:30.935 --> 00:07:33.935
+rules were letting all of these trades
+
+00:07:32.655 --> 00:07:35.615
+that the client would have just looked
+
+00:07:33.935 --> 00:07:36.855
+over and had skipped during his walk
+
+00:07:35.615 --> 00:07:37.655
+forward testing or just looking at
+
+00:07:36.855 --> 00:07:39.015
+charts.
+
+00:07:37.655 --> 00:07:40.175
+So the strategy on paper and the
+
+00:07:39.015 --> 00:07:41.695
+strategy in their head were two
+
+00:07:40.175 --> 00:07:43.135
+different things. Now, most people do
+
+00:07:41.695 --> 00:07:44.735
+this without even noticing. When you
+
+00:07:43.135 --> 00:07:46.095
+scroll through old charts, you'll see
+
+00:07:44.735 --> 00:07:46.935
+the one that worked and say, hey, yeah,
+
+00:07:46.095 --> 00:07:48.255
+like that's actually a really good
+
+00:07:46.935 --> 00:07:49.975
+example. That's where I would take that
+
+00:07:48.255 --> 00:07:51.455
+trade. And you see one that lost and you
+
+00:07:49.975 --> 00:07:52.895
+go, ha, I would have skipped that. And
+
+00:07:51.455 --> 00:07:54.175
+even for people that say, hey, look, I
+
+00:07:52.895 --> 00:07:55.815
+don't do that, I look at all the losing
+
+00:07:54.175 --> 00:07:57.335
+trades, believe me, once you translate
+
+00:07:55.815 --> 00:07:59.415
+it into code, it is often quite
+
+00:07:57.335 --> 00:08:01.735
+different. So that's number four. The
+
+00:07:59.415 --> 00:08:03.655
+winners tested it properly and they let
+
+00:08:01.735 --> 00:08:05.655
+a computer take every single trade the
+
+00:08:03.655 --> 00:08:08.135
+rules allowed, even the bad ones, even
+
+00:08:05.655 --> 00:08:10.017
+the losing ones. But the $1.6 million
+
+00:08:08.135 --> 00:08:11.537
+back test did run on a computer. So
+
+00:08:10.017 --> 00:08:13.057
+what's the problem with that one? Well,
+
+00:08:11.537 --> 00:08:15.737
+the average winning trade was over
+
+00:08:13.057 --> 00:08:17.797
+$10,000 and the worst drop in the entire
+
+00:08:15.737 --> 00:08:19.977
+back test was just $650.
+
+00:08:17.797 --> 00:08:21.217
+And when I saw this, I knew instantly
+
+00:08:19.977 --> 00:08:23.297
+that, hey, look, something's got to be
+
+00:08:21.217 --> 00:08:25.137
+going wrong here and I got suspicious.
+
+00:08:23.297 --> 00:08:26.937
+So we went through his back test and we
+
+00:08:25.137 --> 00:08:28.457
+found the issue for him. It was running
+
+00:08:26.937 --> 00:08:30.417
+on smoothed candles, which are called
+
+00:08:28.457 --> 00:08:31.537
+Heikin Ashi candles. A normal candle
+
+00:08:30.417 --> 00:08:33.577
+shows you the price that actually
+
+00:08:31.537 --> 00:08:34.977
+traded. A smooth one blends them with
+
+00:08:33.577 --> 00:08:36.937
+the candle before so it looks a lot
+
+00:08:34.977 --> 00:08:38.937
+cleaner, but you can't actually trade at
+
+00:08:36.937 --> 00:08:40.497
+those prices. So the real prices could
+
+00:08:38.937 --> 00:08:41.937
+have gone straight through your stop and
+
+00:08:40.497 --> 00:08:43.377
+the back test would have never known.
+
+00:08:41.937 --> 00:08:44.857
+And that's why you never use custom
+
+00:08:43.377 --> 00:08:46.937
+candles like these unless you have
+
+00:08:44.857 --> 00:08:48.537
+really detailed data like tick data, so
+
+00:08:46.937 --> 00:08:50.377
+you can see every single move inside of
+
+00:08:48.537 --> 00:08:51.737
+a candle in case you're doing intra bar
+
+00:08:50.377 --> 00:08:53.017
+kind of like candle action. And
+
+00:08:51.737 --> 00:08:54.697
+additionally, you'll normally want a
+
+00:08:53.017 --> 00:08:56.537
+different set of these candles for
+
+00:08:54.697 --> 00:08:57.737
+historically when testing and then ones
+
+00:08:56.537 --> 00:08:59.617
+that you can visually look at just for
+
+00:08:57.737 --> 00:09:01.297
+your own reference. And this granularity
+
+00:08:59.617 --> 00:09:03.137
+of data matters even more if your trades
+
+00:09:01.297 --> 00:09:04.737
+happen inside the same candle. And it's
+
+00:09:03.137 --> 00:09:05.897
+also why I spotted this so quickly,
+
+00:09:04.737 --> 00:09:07.537
+because instantly when he said, you
+
+00:09:05.897 --> 00:09:09.577
+know, I'm using Heikin Ashi candles, a
+
+00:09:07.537 --> 00:09:11.257
+lot of people make this mistake. So be
+
+00:09:09.577 --> 00:09:12.777
+sure to check the candles we're testing
+
+00:09:11.257 --> 00:09:14.057
+on. It only takes about 10 seconds to do
+
+00:09:12.777 --> 00:09:15.857
+this, so please do this after this
+
+00:09:14.057 --> 00:09:17.217
+video. But that was only the first thing
+
+00:09:15.857 --> 00:09:19.697
+actually wrong with his back test
+
+00:09:17.217 --> 00:09:21.537
+because the 1.6 million was for 12
+
+00:09:19.697 --> 00:09:23.377
+months when he only had about four
+
+00:09:21.537 --> 00:09:25.417
+months of data. And he'd actually got to
+
+00:09:23.377 --> 00:09:27.257
+that number by going in and changing the
+
+00:09:25.417 --> 00:09:29.057
+settings. So how much would you actually
+
+00:09:27.257 --> 00:09:31.217
+trust this? Well, I also had people
+
+00:09:29.057 --> 00:09:33.177
+telling me, look, at this time of day,
+
+00:09:31.217 --> 00:09:35.337
+the markets are closed higher eight
+
+00:09:33.177 --> 00:09:37.177
+times out of the last 10. So in their
+
+00:09:35.337 --> 00:09:38.297
+head, they've got 80% odds and they're
+
+00:09:37.177 --> 00:09:40.097
+going to say, hey, look, I'm going long
+
+00:09:38.297 --> 00:09:42.817
+during this time. But let's say you flip
+
+00:09:40.097 --> 00:09:44.377
+a coin for 10 times and eight of those
+
+00:09:42.817 --> 00:09:45.657
+times you get heads. You wouldn't turn
+
+00:09:44.377 --> 00:09:47.817
+around and tell me that, hey, look, it
+
+00:09:45.657 --> 00:09:49.217
+lands on heads 80% of the time and that
+
+00:09:47.817 --> 00:09:51.337
+means we have an 80% chance of landing
+
+00:09:49.217 --> 00:09:53.417
+on heads. But people do this exactly
+
+00:09:51.337 --> 00:09:55.337
+with their own money every single day.
+
+00:09:53.417 --> 00:09:58.417
+With eight wins out of 10, your real win
+
+00:09:55.337 --> 00:09:59.857
+rate could be anywhere from 44% to 97%.
+
+00:09:58.417 --> 00:10:01.177
+So you could be losing money or you
+
+00:09:59.857 --> 00:10:03.177
+could have the best strategy you'll ever
+
+00:10:01.177 --> 00:10:04.537
+find, but simply 10 trades is never
+
+00:10:03.177 --> 00:10:06.377
+going to tell you that. And it's the
+
+00:10:04.537 --> 00:10:07.937
+same thing with four months of data.
+
+00:10:06.377 --> 00:10:09.257
+You've seen one kind of market and
+
+00:10:07.937 --> 00:10:11.418
+you've got no idea what it does in the
+
+00:10:09.257 --> 00:10:13.218
+next one. So that's number five. They
+
+00:10:11.418 --> 00:10:14.898
+had enough trades before they believed
+
+00:10:13.218 --> 00:10:16.938
+any of it. And when somebody shows them
+
+00:10:14.898 --> 00:10:18.978
+a win rate, you know, that even includes
+
+00:10:16.938 --> 00:10:20.178
+me, you have to ask how many trades it
+
+00:10:18.978 --> 00:10:21.938
+actually came from before you get
+
+00:10:20.178 --> 00:10:23.418
+excited. Now, the annoying part of this
+
+00:10:21.938 --> 00:10:25.378
+is you can actually get all five of
+
+00:10:23.418 --> 00:10:26.938
+these right and one day the strategy can
+
+00:10:25.378 --> 00:10:28.538
+still stop working. And by the way,
+
+00:10:26.938 --> 00:10:30.218
+before I get to that, if you've got an
+
+00:10:28.538 --> 00:10:32.618
+idea for an algo and it's still not
+
+00:10:30.218 --> 00:10:34.658
+live, I'm running a live workshop on
+
+00:10:32.618 --> 00:10:36.618
+January 2nd where I'll show you how I'll
+
+00:10:34.658 --> 00:10:39.218
+get your first live algo running in
+
+00:10:36.618 --> 00:10:41.378
+2027. It is linked below and it's priced
+
+00:10:39.218 --> 00:10:42.938
+at just a cup of coffee. So here's Jim
+
+00:10:41.378 --> 00:10:43.418
+Simons on why good strategies stop
+
+00:10:42.938 --> 00:10:46.138
+working.
+
+00:10:43.418 --> 00:10:48.058
+>> Well, any one anomaly might be a random
+
+00:10:46.138 --> 00:10:49.898
+thing. However, if you have enough data,
+
+00:10:48.058 --> 00:10:53.258
+you can tell that it's not. But these
+
+00:10:49.898 --> 00:10:54.458
+things uh fade after a while. Anomalies
+
+00:10:53.258 --> 00:10:55.578
+can get washed out.
+
+00:10:54.458 --> 00:10:57.218
+>> I worked with a hedge fund that was
+
+00:10:55.578 --> 00:10:58.698
+actually trading meme coins for a time.
+
+00:10:57.218 --> 00:10:59.658
+They weren't some huge firm, and to be
+
+00:10:58.698 --> 00:11:01.378
+honest, they were actually really
+
+00:10:59.658 --> 00:11:02.858
+scrappy about it, but in a good way. And
+
+00:11:01.378 --> 00:11:04.538
+they noticed a ton of money moving
+
+00:11:02.858 --> 00:11:06.378
+through these, you know, meme coins, and
+
+00:11:04.538 --> 00:11:07.858
+nobody was paying attention to them at
+
+00:11:06.378 --> 00:11:09.298
+that period of time. And there was
+
+00:11:07.858 --> 00:11:11.298
+something incredibly special about meme
+
+00:11:09.298 --> 00:11:12.658
+coins, which was the spread. The spread
+
+00:11:11.298 --> 00:11:14.578
+is just the gap between the price you
+
+00:11:12.658 --> 00:11:16.138
+pay and the price you sell at. With meme
+
+00:11:14.578 --> 00:11:17.378
+coins, it was absolutely crazy. Let's
+
+00:11:16.138 --> 00:11:19.178
+say people are buying it for, you know,
+
+00:11:17.378 --> 00:11:20.898
+$1.10 and they were actually selling it
+
+00:11:19.178 --> 00:11:22.338
+for a dollar. If you could be the person
+
+00:11:20.898 --> 00:11:23.978
+sitting in the middle, you could collect
+
+00:11:22.338 --> 00:11:25.818
+those 10 cents and you could do that
+
+00:11:23.978 --> 00:11:27.418
+over and over and over again all day
+
+00:11:25.818 --> 00:11:28.898
+long. And that's kind of what you call
+
+00:11:27.418 --> 00:11:30.218
+market making. Normally, you're up
+
+00:11:28.898 --> 00:11:32.098
+against one of the fastest firms in the
+
+00:11:30.218 --> 00:11:33.938
+world though, but on these coins, barely
+
+00:11:32.098 --> 00:11:35.818
+anybody had turned up yet. So we built
+
+00:11:33.938 --> 00:11:37.298
+the algos and for four to five months,
+
+00:11:35.818 --> 00:11:39.438
+they were absolutely printing money
+
+00:11:37.298 --> 00:11:41.718
+every single day. And then it stopped
+
+00:11:39.438 --> 00:11:43.358
+working. So was that a failure? Well, a
+
+00:11:41.718 --> 00:11:45.078
+lot of people would actually say so. But
+
+00:11:43.358 --> 00:11:47.038
+remember, this was the money sitting on
+
+00:11:45.078 --> 00:11:49.078
+the street. They saw it early and they
+
+00:11:47.038 --> 00:11:50.438
+went and picked it up. So that's number
+
+00:11:49.078 --> 00:11:51.918
+six. They took the money while it
+
+00:11:50.438 --> 00:11:52.998
+lasted. And this is really different to
+
+00:11:51.918 --> 00:11:54.878
+the Bitcoin strategy I mentioned
+
+00:11:52.998 --> 00:11:56.238
+earlier. With that one, being down is
+
+00:11:54.878 --> 00:11:57.118
+kind of part of the deal. You sit there
+
+00:11:56.238 --> 00:11:58.718
+and you kind of have to take that
+
+00:11:57.118 --> 00:12:00.198
+drawdown. With this one though, if the
+
+00:11:58.718 --> 00:12:01.998
+reason's gone, you're you're done.
+
+00:12:00.198 --> 00:12:03.558
+There's nothing else to trade here. So
+
+00:12:01.998 --> 00:12:04.558
+before you go live, write down what
+
+00:12:03.558 --> 00:12:05.918
+would actually tell you that the
+
+00:12:04.558 --> 00:12:07.718
+reason's gone for why you would make
+
+00:12:05.918 --> 00:12:09.638
+money. For something like this, it's the
+
+00:12:07.718 --> 00:12:11.758
+spread. Once that gap closes, there's
+
+00:12:09.638 --> 00:12:13.819
+nothing really left to collect. Or maybe
+
+00:12:11.758 --> 00:12:15.299
+there isn't enough volume going through
+
+00:12:13.819 --> 00:12:16.699
+or more competitors have shown up and
+
+00:12:15.299 --> 00:12:18.499
+now it's way more competitive.
+
+00:12:16.699 --> 00:12:20.219
+Otherwise, you'll be there for 6 months
+
+00:12:18.499 --> 00:12:21.579
+later giving back all your profits that
+
+00:12:20.219 --> 00:12:23.579
+you would earned during that 4 to 5
+
+00:12:21.579 --> 00:12:25.019
+month window. So for me personally, risk
+
+00:12:23.579 --> 00:12:26.779
+premiums pay my bills and they're kind
+
+00:12:25.019 --> 00:12:29.299
+of the foundation of my portfolio.
+
+00:12:26.779 --> 00:12:31.459
+Inefficiencies juice my returns. But
+
+00:12:29.299 --> 00:12:33.139
+even the good strategies can die on you.
+
+00:12:31.459 --> 00:12:34.179
+So what can you actually do about it?
+
+00:12:33.139 --> 00:12:36.059
+Well, that's where the client with
+
+00:12:34.179 --> 00:12:37.859
+millions came in. He already had a
+
+00:12:36.059 --> 00:12:39.419
+multi-million dollar portfolio and a lot
+
+00:12:37.859 --> 00:12:41.339
+of it even moved with the stock market
+
+00:12:39.419 --> 00:12:42.739
+or was trend following strategies. So he
+
+00:12:41.339 --> 00:12:44.299
+asked me for something that moved
+
+00:12:42.739 --> 00:12:45.819
+completely differently. And why would
+
+00:12:44.299 --> 00:12:47.179
+anyone actually want that though? Well,
+
+00:12:45.819 --> 00:12:48.779
+let's say you've got two strategies.
+
+00:12:47.179 --> 00:12:50.979
+They both make money at the same time.
+
+00:12:48.779 --> 00:12:52.339
+So if they lose on the same days, you
+
+00:12:50.979 --> 00:12:54.099
+really just got one strategy actually
+
+00:12:52.339 --> 00:12:55.859
+running but double the size. But let's
+
+00:12:54.099 --> 00:12:57.779
+say now they don't move together at all
+
+00:12:55.859 --> 00:12:59.499
+and you split your money evenly between
+
+00:12:57.779 --> 00:13:01.499
+them. Your swings are now going to get
+
+00:12:59.499 --> 00:13:03.059
+about 29% smaller and you're still going
+
+00:13:01.499 --> 00:13:04.899
+to make the same return. And that makes
+
+00:13:03.059 --> 00:13:06.699
+it a lot easier to sit through. Now,
+
+00:13:04.899 --> 00:13:08.859
+there is a price for that though as well
+
+00:13:06.699 --> 00:13:10.339
+because there always is. To find things
+
+00:13:08.859 --> 00:13:12.379
+that move differently, we often had to
+
+00:13:10.339 --> 00:13:14.099
+go into smaller markets. You can find
+
+00:13:12.379 --> 00:13:15.739
+them in bigger markets, but [gasps] in
+
+00:13:14.099 --> 00:13:17.379
+smaller markets, the often is just more
+
+00:13:15.739 --> 00:13:19.459
+opportunities, which can often be more
+
+00:13:17.379 --> 00:13:20.979
+uncorrelated to bigger markets. And he
+
+00:13:19.459 --> 00:13:23.099
+was running this on about a million
+
+00:13:20.979 --> 00:13:24.459
+dollars. So if you throw all of that in
+
+00:13:23.099 --> 00:13:26.259
+at once, you're definitely going to push
+
+00:13:24.459 --> 00:13:28.019
+the price against you. So a big part of
+
+00:13:26.259 --> 00:13:30.139
+the work we ended up working on was just
+
+00:13:28.019 --> 00:13:31.979
+getting in and out of a position. But
+
+00:13:30.139 --> 00:13:33.979
+that's number seven. They added what
+
+00:13:31.979 --> 00:13:35.819
+they didn't already have. It's really
+
+00:13:33.979 --> 00:13:37.779
+easy to find one more thing that works
+
+00:13:35.819 --> 00:13:39.499
+and then go and build three more things
+
+00:13:37.779 --> 00:13:41.139
+kind of like it. So before you add the
+
+00:13:39.499 --> 00:13:42.579
+next one, put it next to the ones you've
+
+00:13:41.139 --> 00:13:44.379
+already got working and check the
+
+00:13:42.579 --> 00:13:46.299
+correlation and just see how much of
+
+00:13:44.379 --> 00:13:47.859
+them move together. If they both lost on
+
+00:13:46.299 --> 00:13:49.339
+the same days, you haven't really added
+
+00:13:47.859 --> 00:13:50.619
+anything worthwhile. So let's go
+
+00:13:49.339 --> 00:13:52.899
+actually go back to those two clients
+
+00:13:50.619 --> 00:13:54.619
+from the start. The $1.6 million one
+
+00:13:52.899 --> 00:13:56.419
+that looked absolutely perfect, but it
+
+00:13:54.619 --> 00:13:57.739
+was only on about 4 months of data and
+
+00:13:56.419 --> 00:13:59.499
+it was on prices you couldn't actually
+
+00:13:57.739 --> 00:14:01.219
+trade. And then if we look at Jason's
+
+00:13:59.499 --> 00:14:02.899
+that looked pretty ordinary, but he
+
+00:14:01.219 --> 00:14:04.699
+could actually tell you why the money
+
+00:14:02.899 --> 00:14:06.579
+was there and then he also had the
+
+00:14:04.699 --> 00:14:08.379
+trades to back it up. And this explains
+
+00:14:06.579 --> 00:14:10.219
+what the winners knew. They started with
+
+00:14:08.379 --> 00:14:12.139
+a reason and then they used the back
+
+00:14:10.219 --> 00:14:14.019
+test to try and break it. Most people do
+
+00:14:12.139 --> 00:14:15.539
+it the other way around. So they find a
+
+00:14:14.019 --> 00:14:17.121
+perfect back test first and then they go
+
+00:14:15.539 --> 00:14:18.601
+looking a reason to believe in it. So if
+
+00:14:17.121 --> 00:14:20.281
+you're trading something right now, go
+
+00:14:18.601 --> 00:14:21.561
+and run it through all seven. And if it
+
+00:14:20.281 --> 00:14:23.081
+fails a couple of them, it's a lot
+
+00:14:21.561 --> 00:14:24.721
+cheaper to find out this way from this
+
+00:14:23.081 --> 00:14:26.161
+video than actually trading it live. And
+
+00:14:24.721 --> 00:14:28.321
+if you want to get into algorithmic
+
+00:14:26.161 --> 00:14:30.481
+trading in 2027 or you're not sure where
+
+00:14:28.321 --> 00:14:32.121
+to start with it or how to use the AI
+
+00:14:30.481 --> 00:14:33.761
+we've got today to actually do it, come
+
+00:14:32.121 --> 00:14:35.681
+and join my live workshop on January
+
+00:14:33.761 --> 00:14:37.521
+2nd. I'll show you the roadmap I'd
+
+00:14:35.681 --> 00:14:39.321
+follow personally in 2027, and you can
+
+00:14:37.521 --> 00:14:41.161
+also ask me about the parts you're stuck
+
+00:14:39.321 --> 00:14:43.001
+on. The link is in the description, so
+
+00:14:41.161 --> 00:14:44.761
+be sure to check it out. And if you want
+
+00:14:43.001 --> 00:14:46.481
+to see what running 10 live algos with
+
+00:14:44.761 --> 00:14:48.241
+my own money actually looks like, I went
+
+00:14:46.481 --> 00:14:50.001
+through all of it in this recent video,
+
+00:14:48.241 --> 00:14:51.361
+including the bad months. So check it
+
+00:14:50.001 --> 00:14:53.561
+out over here, and I'll see you in the
+
+00:14:51.361 --> 00:14:53.561
+next one.

@@ -1,0 +1,112 @@
+{
+  "channel": "Unbiased Trading",
+  "handle": "@UnbiasedTradingGoshawk",
+  "channel_url": "https://www.youtube.com/@UnbiasedTradingGoshawk",
+  "captured_at": "2026-12-30",
+  "videos": [
+    {
+      "id": "-in9mN9rXdk",
+      "title": "I Tested 400 Trading Algos, Here's What Made Them Win",
+      "url": "https://www.youtube.com/watch?v=-in9mN9rXdk",
+      "upload_date": "2026-12-29",
+      "upload_time_utc": "2026-12-29T14:20:47Z",
+      "upload_time_wib": "2026-12-29 21:20 WIB",
+      "duration": "14:52",
+      "duration_sec": 892,
+      "views": 25292,
+      "likes": 338,
+      "comments": 28,
+      "channel_followers": 61300,
+      "word_count": 3696,
+      "transcript_snippets": 510,
+      "transcript_file": "transcripts/in9mN9rXdk.transcript.md",
+      "plain_text_file": "transcripts/in9mN9rXdk.transcript.txt",
+      "vtt_file": "raw_vtt/in9mN9rXdk.en.vtt",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Which backtest would you pick?",
+          "end_time": 48
+        },
+        {
+          "start_time": 48,
+          "title": "Lesson 1",
+          "end_time": 162
+        },
+        {
+          "start_time": 162,
+          "title": "Lesson 2",
+          "end_time": 265
+        },
+        {
+          "start_time": 265,
+          "title": "Lesson 3",
+          "end_time": 409
+        },
+        {
+          "start_time": 409,
+          "title": "Lesson 4",
+          "end_time": 486
+        },
+        {
+          "start_time": 486,
+          "title": "Inside the $1.6 million backtest",
+          "end_time": 567
+        },
+        {
+          "start_time": 567,
+          "title": "Lesson 5",
+          "end_time": 620
+        },
+        {
+          "start_time": 620,
+          "title": "Lesson 6",
+          "end_time": 749
+        },
+        {
+          "start_time": 749,
+          "title": "Lesson 7",
+          "end_time": 829
+        },
+        {
+          "start_time": 829,
+          "title": "What the winners knew",
+          "end_time": 864
+        },
+        {
+          "start_time": 864,
+          "title": "Starting algo trading in 2027",
+          "end_time": 892
+        }
+      ],
+      "description": "My live workshop on January 2: https://2027webinar.unbiasedtrading.info/?from=400algos\n\nI've tested over 400 trading algos. The ones that made money had seven things in common, and the first one is the opposite of what people kept asking me for.\n\nBecome an algorithmic trader in 2027: https://www.cryptomomentumgroup.com/\n\nThe Broker I Use: https://www.clearstreet.com/partner/goshawktrades\n\nChapters:\n0:00 Which backtest would you pick?\n0:48 Lesson 1\n2:42 Lesson 2\n4:25 Lesson 3\n6:49 Lesson 4\n8:06 Inside the $1.6 million backtest\n9:27 Lesson 5\n10:20 Lesson 6\n12:29 Lesson 7\n13:49 What the winners knew\n14:24 Starting algo trading in 2027\n\nWatch this video next: https://youtu.be/2EYmqLEz4-g?si=EEXrFhTnK7Q9OY62\n\nTwitter: https://x.com/GoshawkTrades\n\nThe sources in the video:\n\"A Century of Evidence on Trend-Following Investing\": https://www.aqr.com/Insights/Research/Journal-Article/A-Century-of-Evidence-on-Trend-Following-Investing\nJim Simons, \"The mathematician who cracked Wall Street\": https://www.youtube.com/watch?v=U5kIdtMJGc8\n\nIf you liked the video, hit the thumbs up and share it with fellow traders or aspiring traders.\n\nABOUT THE RESULTS: The client results in this video are their own and are not typical. The Bitcoin strategy is a backtest on one coin that went up a lot over that period. All investments involve risk; past performance does not guarantee future results.\n\nDISCLAIMER: I am not a financial adviser nor a CPA. These videos are for educational and entertainment purposes only. Investing of any kind involves risk. While it is possible to minimize risk, your investments are solely your responsibility. It is imperative that you conduct your own research. I am just sharing my opinion with no guarantee of gains or losses on investments.",
+      "tags": [
+        "algorithmic trading",
+        "quantitative trading",
+        "algo trading",
+        "quant trading",
+        "automated trading",
+        "crypto trading bot",
+        "momentum trading",
+        "automated trading bot",
+        "trading strategy",
+        "jim simons",
+        "quant finance",
+        "ai trading",
+        "trading algorithm",
+        "mean reversion",
+        "trading bot",
+        "trading bots",
+        "algo trading strategies",
+        "trading strategy backtest",
+        "quant trading strategies",
+        "profitable trading strategy",
+        "bitcoin trading strategy",
+        "hedge fund",
+        "unbiased trading",
+        "day trading",
+        "best trading bot"
+      ]
+    }
+  ]
+}
